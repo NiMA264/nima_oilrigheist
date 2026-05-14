@@ -1,11 +1,11 @@
--- NiMa OilRigheist
--- Author: NɪMᴀ
+﻿-- NiMa OilRigheist
+-- Author: NÉªMá´€
 -- Discord: nima_61161
 
 Config = {}
 Config['Branding'] = {
     Name = 'NiMa OilRigheist',
-    Author = 'NɪMᴀ',
+    Author = 'NÉªMá´€',
     Discord = 'nima_61161',
     Invite = 'https://discord.gg/aevtyT7h2N'
 }
@@ -16,8 +16,8 @@ Config['Security'] = {
 Config['UpdateCheck'] = {
     Enabled = true,
     CurrentVersion = '1.0.0',
-    VersionUrl = 'https://raw.githubusercontent.com/OWNER/REPO/main/version.json',
-    ReleaseUrl = 'https://github.com/OWNER/REPO/releases'
+    VersionUrl = 'https://raw.githubusercontent.com/NiMA264/nima_oilrigheist/main/version.json',
+    ReleaseUrl = 'https://github.com/NiMA264/nima_oilrigheist/releases'
 }
 
 Config['OilRigHeist'] = {
@@ -196,3 +196,4 @@ Strings = {
     ['change_slice'] = 'Change slice',
     ['exit'] = 'Exit',
 }
+
